@@ -1,6 +1,6 @@
 ### Hi, I'm Ekin 👋
 
-I'm a Software Engineering & IT student at **42 Vienna** with a background in business and ICT (**Commercial Academy**). I focus on **Linux systems administration, containerization, network infrastructure and backend/web deployment**.
+I'm a Software Engineering & IT student at **42 Vienna** with a background in Business and ICT (**Commercial Academy**). I focus on **Linux Systems Administration, Containerization, Network Infrastructure and Web Development**.
 
 - 🔭 Currently finishing my Common Core at **42 Vienna** (building **ft_transcendence**)
 - 🛠️ Experienced with **Linux/UNIX, Docker, NGINX, Bash scripting, TCP/IP networking, and C/C++**
