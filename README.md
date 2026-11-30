@@ -11,28 +11,6 @@ I'm a Software Engineering & IT student at **42 Vienna** with a background in bu
 
 ---
 
-### 🔧 Technical Stack
-
-**Operating Systems & Networking**
-![Linux](https://shields.io)
-![Ubuntu](https://shields.io)
-![Bash](https://shields.io)
-![Windows](https://shields.io)
-
-**Containers, Web Servers & DevOps**
-![Docker](https://shields.io)
-![NGINX](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-
-**Programming & Databases**
-![C](https://shields.io)
-![C++](https://shields.io)
-![TypeScript](https://shields.io)
-![MariaDB](https://shields.io)
-
----
-
 ### 🚀 Featured Projects
 
 - **[Inception](https://github.com)** — Multi-container Linux web infrastructure built from scratch using **Docker Compose**, featuring **NGINX** (SSL/TLS v1.2/1.3), **WordPress (PHP-FPM)**, and **MariaDB** with custom bridge networking and persistent volumes.
